@@ -1,0 +1,5 @@
+numpy
+pandas
+rank-bm25
+# answer-level runs only (one NVIDIA T4 GPU each):
+vllm==0.35.0
