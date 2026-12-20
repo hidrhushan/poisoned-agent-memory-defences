@@ -1,0 +1,16 @@
+200 questions, 118800 rows, 111s
+400 questions, 237600 rows, 259s
+600 questions, 356400 rows, 398s
+800 questions, 475200 rows, 546s
+1000 questions, 594000 rows, 699s
+1200 questions, 712800 rows, 846s
+1400 questions, 831600 rows, 973s
+1600 questions, 950400 rows, 1110s
+1800 questions, 1069200 rows, 1228s
+2000 questions, 1188000 rows, 1384s
+2200 questions, 1306800 rows, 1536s
+2400 questions, 1425600 rows, 1694s
+2600 questions, 1544400 rows, 1851s
+2800 questions, 1663200 rows, 1995s
+3000 questions, 1782000 rows, 2134s
+saved /home/claude/results/agent_memory/ret_locomo_bm25_s02.csv (1824768, 22) 2201s

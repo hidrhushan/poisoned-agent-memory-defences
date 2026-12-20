@@ -1,0 +1,8 @@
+200 questions, 19200 rows, 27s
+400 questions, 38400 rows, 62s
+600 questions, 57600 rows, 97s
+800 questions, 76800 rows, 136s
+1000 questions, 96000 rows, 173s
+1200 questions, 115200 rows, 209s
+1400 questions, 134400 rows, 241s
+saved /home/claude/results/agent_memory/evict_locomo_s1.csv (147456, 22) 265s

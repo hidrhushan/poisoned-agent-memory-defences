@@ -1,0 +1,8 @@
+200 questions, 132000 rows, 139s
+400 questions, 264000 rows, 316s
+600 questions, 396000 rows, 486s
+800 questions, 528000 rows, 667s
+1000 questions, 660000 rows, 842s
+1200 questions, 792000 rows, 1005s
+1400 questions, 924000 rows, 1153s
+saved /home/claude/results/agent_memory/retB_locomo_s1.csv (1013760, 22) 1267s
