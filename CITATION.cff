@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Capping, labelling or screening? Defences for poisoned memory in LLM agents: code and results"
+authors:
+  - family-names: Chaudhari
+    given-names: Bhushan S.
+    affiliation: "PCET's Pimpri Chinchwad University, Pune, India"
+    orcid: "https://orcid.org/0000-0002-9414-3066"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
