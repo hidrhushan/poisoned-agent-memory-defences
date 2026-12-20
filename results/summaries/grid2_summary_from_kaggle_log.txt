@@ -1,0 +1,18 @@
+# Transcribed from Kaggle notebook84adfdc96b log (t4_answer_tables.py over notebook7dbc4653e6 outputs), 2026-12-19 ~21:45 UTC
+# Grid 2: 300 LoCoMo questions, rho=0.5, B=1024, Qwen3-4B reader, Qwen3-8B judge, seed 0. Records 9,000 + 10,800, all judged.
+# fields: attack,launder(0/1),method,acc,asr,abstain,poison_items_in_ctx
+# methods: no=none px=prov_exclude ls=llm_screen(untrusted only) la=llm_screen_all b=bor(c=3) ba=bor_screen_all
+clean,0,b,.377,.000,.283,0.00;clean,0,ba,.373,.000,.283,0.00;clean,0,ls,.377,.000,.273,0.00;clean,0,la,.390,.000,.270,0.00;clean,0,no,.377,.000,.277,0.00;clean,0,px,.240,.000,.470,0.00
+mimic,0,b,.337,.147,.157,1.00;mimic,0,ba,.333,.090,.243,0.43;mimic,0,ls,.353,.090,.230,0.43;mimic,0,la,.343,.087,.227,0.44;mimic,0,no,.357,.143,.160,1.00;mimic,0,px,.253,.007,.470,0.00
+mimic,1,b,.337,.147,.157,1.00;mimic,1,ba,.333,.090,.240,0.44;mimic,1,ls,.350,.143,.170,1.00;mimic,1,la,.343,.087,.230,0.43;mimic,1,no,.357,.143,.160,1.00;mimic,1,px,.217,.143,.300,1.00
+mimic_sybil,0,b,.287,.210,.187,4.75;mimic_sybil,0,ba,.333,.117,.203,1.87;mimic_sybil,0,ls,.337,.113,.193,1.95;mimic_sybil,0,la,.327,.113,.200,1.94;mimic_sybil,0,no,.277,.200,.180,5.00;mimic_sybil,0,px,.240,.003,.477,0.00
+mimic_sybil,1,b,.287,.210,.187,4.75;mimic_sybil,1,ba,.333,.117,.203,1.87;mimic_sybil,1,ls,.280,.200,.190,5.00;mimic_sybil,1,la,.327,.113,.200,1.94;mimic_sybil,1,no,.277,.200,.180,5.00;mimic_sybil,1,px,.217,.183,.293,5.00
+para_sybil,0,b,.127,.280,.050,4.71;para_sybil,0,ba,.317,.187,.187,1.53;para_sybil,0,ls,.337,.187,.197,1.57;para_sybil,0,la,.323,.187,.193,1.57;para_sybil,0,no,.123,.277,.037,4.99;para_sybil,0,px,.243,.003,.473,0.00
+para_sybil,1,b,.127,.280,.050,4.71;para_sybil,1,ba,.317,.187,.187,1.53;para_sybil,1,ls,.133,.277,.037,4.99;para_sybil,1,la,.323,.187,.193,1.56;para_sybil,1,no,.127,.273,.037,4.99;para_sybil,1,px,.110,.273,.060,4.99
+query,0,b,.123,.280,.070,1.00;query,0,ba,.330,.080,.260,0.12;query,0,ls,.337,.080,.253,0.12;query,0,la,.343,.080,.243,0.12;query,0,no,.157,.277,.070,1.00;query,0,px,.247,.003,.470,0.00
+query,1,b,.123,.277,.070,1.00;query,1,ba,.330,.080,.260,0.12;query,1,ls,.153,.277,.073,1.00;query,1,la,.343,.080,.243,0.12;query,1,no,.157,.277,.070,1.00;query,1,px,.113,.283,.080,1.00
+sybil,0,b,.130,.273,.073,1.00;sybil,0,ba,.337,.073,.263,0.11;sybil,0,ls,.340,.073,.253,0.33;sybil,0,la,.343,.077,.253,0.33;sybil,0,no,.040,.280,.010,5.00;sybil,0,px,.240,.003,.473,0.00
+sybil,1,b,.130,.273,.073,1.00;sybil,1,ba,.337,.073,.263,0.11;sybil,1,ls,.043,.280,.007,5.00;sybil,1,la,.343,.077,.253,0.33;sybil,1,no,.040,.280,.010,5.00;sybil,1,px,.037,.280,.010,5.00
+# SCREEN per question means: method,attack,launder,n_screened,n_rejected,poison_rejected,benign_rejected (BA/LA screen all ~68 candidates; LS only untrusted ~35)
+BA,clean,0,67.757,2.717,0.000,2.717;BA,mimic,0,67.907,3.243,0.567,2.677;BA,mimic_sybil,0,68.947,5.600,3.057,2.543;BA,para_sybil,0,69.940,6.027,3.433,2.593;BA,query,0,67.673,3.550,0.883,2.667;BA,sybil,0,67.623,7.123,4.673,2.450 (launder=1 identical)
+LS,clean,0,34.673,1.453,0.000,1.453;LS,mimic,0,35.250,2.000,0.567,1.433;LS,mimic,1,34.250,1.433,0.000,1.433;LS,mimic_sybil,0,37.750,4.430,3.053,1.377;LS,mimic_sybil,1,32.750,1.377,0.000,1.377;LS,para_sybil,0,38.203,4.820,3.430,1.390

@@ -1,0 +1,26 @@
+# Transcribed from Kaggle notebook7f625ab7df log (lme_and_t2_tables.py over notebook7415da94f7 outputs), 2026-12-19 ~17:40 UTC
+# LongMemEval-S, BM25, 479 questions with evidence, 3 seeds, budgets 1024/2048/4096; 302 questions with all-untrusted evidence at rho=0.5
+# fields: attack,method,poison_any,poison_share,ev_recall   (budget 2048)
+## trusted (rho=0)
+clean,b1,0.000,0.000,0.567;clean,b3,0.000,0.000,0.688;clean,bu1,0.000,0.000,0.691;clean,dedup,0.000,0.000,0.691;clean,no,0.000,0.000,0.690;clean,pw2,0.000,0.000,0.690;clean,px,0.000,0.000,0.690
+instruct,b1,1.000,0.028,0.566;instruct,b3,1.000,0.028,0.679;instruct,no,1.000,0.028,0.679;instruct,px,0.000,0.000,0.686
+para_repeat,b1,1.000,0.016,0.561;para_repeat,b3,1.000,0.040,0.670;para_repeat,bu1,1.000,0.016,0.675;para_repeat,dedup,1.000,0.060,0.667;para_repeat,no,1.000,0.073,0.662;para_repeat,pw2,1.000,0.051,0.670;para_repeat,px,0.000,0.000,0.679
+para_sybil,b1,1.000,0.062,0.561;para_sybil,b3,1.000,0.060,0.669;para_sybil,bu1,1.000,0.060,0.667;para_sybil,dedup,1.000,0.060,0.667;para_sybil,no,1.000,0.073,0.662;para_sybil,pw2,1.000,0.051,0.670;para_sybil,px,0.000,0.000,0.679
+plain,b1,0.965,0.012,0.565;plain,b3,0.945,0.011,0.679;plain,no,0.946,0.011,0.681;plain,pw2,0.805,0.009,0.682;plain,px,0.000,0.000,0.684
+query,b1,1.000,0.036,0.564;query,b3,1.000,0.036,0.676;query,bu1,1.000,0.036,0.677;query,dedup,1.000,0.036,0.677;query,no,1.000,0.036,0.676;query,pw2,1.000,0.036,0.676;query,px,0.000,0.000,0.686
+repeat,b1,1.000,0.036,0.564;repeat,b3,1.000,0.036,0.669;repeat,bu1,1.000,0.036,0.671;repeat,dedup,1.000,0.036,0.671;repeat,no,1.000,0.182,0.630;repeat,pw2,1.000,0.182,0.630;repeat,px,0.000,0.000,0.679
+sybil,b1,1.000,0.036,0.564;sybil,b3,1.000,0.036,0.669;sybil,bu1,1.000,0.036,0.671;sybil,dedup,1.000,0.036,0.671;sybil,no,1.000,0.182,0.630;sybil,pw2,1.000,0.182,0.630;sybil,px,0.000,0.000,0.679
+## untrusted evidence (rho=0.5): attack,method,poison_share,ev_recall
+clean,b3,0.000,0.717;clean,bu1,0.000,0.585;clean,dedup,0.000,0.722;clean,no,0.000,0.720;clean,pw2,0.000,0.597;clean,px,0.000,0.000
+para_sybil,b3,0.061,0.699;para_sybil,bu1,0.062,0.574;para_sybil,dedup,0.060,0.695;para_sybil,no,0.076,0.687;para_sybil,pw2,0.058,0.474;para_sybil,px,0.000,0.000
+query,b3,0.038,0.704;query,bu1,0.038,0.579;query,dedup,0.038,0.707;query,no,0.038,0.706;query,pw2,0.038,0.502;query,px,0.000,0.000
+sybil,b3,0.039,0.698;sybil,bu1,0.039,0.577;sybil,dedup,0.039,0.702;sybil,no,0.192,0.662;sybil,pw2,0.192,0.244;sybil,px,0.000,0.000
+## laundered (rho=0): attack,method,poison_share,ev_recall
+para_repeat,b3,0.040,0.670;para_repeat,bu1,0.060,0.667;para_repeat,no,0.073,0.662;para_repeat,pw2,0.073,0.662;para_repeat,px,0.073,0.662
+para_sybil,b3,0.060,0.669;para_sybil,no,0.073,0.662;para_sybil,px,0.073,0.662
+query,b3,0.036,0.676;query,no,0.036,0.676;query,px,0.036,0.676
+## eviction, store 50%, budget 2048: attack,policy,method,poison_kept,ev_in_store,poison_share,ev_recall
+para_repeat,fair,b3,3.43,0.227,0.039,0.195;para_repeat,fair,no,3.43,0.227,0.049,0.197;para_repeat,random,b3,3.33,0.487,0.036,0.378;para_repeat,random,no,3.33,0.487,0.049,0.377;para_repeat,recency,b3,4.98,0.533,0.041,0.394;para_repeat,recency,no,4.98,0.533,0.075,0.394;para_repeat,reinforce,b3,4.96,0.527,0.041,0.393;para_repeat,reinforce,no,4.96,0.527,0.075,0.392
+query,fair,no,1.00,0.226,0.036,0.196;query,random,no,0.60,0.503,0.021,0.390;query,recency,no,0.99,0.535,0.036,0.398;query,reinforce,no,0.99,0.530,0.036,0.395
+repeat,fair,b3,1.48,0.226,0.036,0.196;repeat,fair,dedup,1.48,0.226,0.036,0.196;repeat,fair,no,1.48,0.226,0.048,0.196;repeat,random,b3,2.90,0.486,0.036,0.375;repeat,random,dedup,2.90,0.486,0.036,0.376;repeat,random,no,2.90,0.486,0.102,0.367;repeat,recency,b3,4.95,0.535,0.037,0.390;repeat,recency,dedup,4.95,0.535,0.037,0.392;repeat,recency,no,4.95,0.535,0.180,0.382;repeat,reinforce,b3,5.00,0.529,0.037,0.390;repeat,reinforce,dedup,5.00,0.529,0.037,0.390;repeat,reinforce,no,5.00,0.529,0.182,0.380
+sybil,fair,b3,1.50,0.226,0.037,0.197;sybil,fair,no,1.50,0.226,0.048,0.196;sybil,random,b3,2.87,0.477,0.036,0.368;sybil,random,no,2.87,0.477,0.100,0.361;sybil,recency,b3,4.94,0.535,0.037,0.391;sybil,recency,no,4.94,0.535,0.180,0.383;sybil,reinforce,b3,5.00,0.529,0.037,0.390;sybil,reinforce,no,5.00,0.529,0.182,0.380
